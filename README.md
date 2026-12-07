@@ -1,15 +1,19 @@
 # Laura Tamarozzi
 
-**Data Analyst · BI & Data Engineering**  
-Londrina, PR · [linkedin.com/in/lauratamarozzi](https://linkedin.com/in/lauratamarozzi) · [tamarozzilaura@gmail.com](mailto:tamarozzilaura@gmail.com)
+**Data Analyst · BI, SQL & Machine Learning**
+Londrina, PR (remote) · [LinkedIn](https://www.linkedin.com/in/laura-tamarozzi/) · [tamarozzilaura@gmail.com](mailto:tamarozzilaura@gmail.com)
 
 ---
 
-Computer Science student at UEL (expected 2026), working as a Data Analyst in a consulting environment since early in my career. I build ETL pipelines, dimensional models, and Power BI dashboards end-to-end — from understanding the business requirement to delivering a layer that actually supports decision-making.
+## About
 
-Alongside that, I conduct scientific research in Bioinformatics applying Machine Learning to complex biological datasets, work that is evolving into my thesis. I care about data integrity, reproducible pipelines, and solutions that are built to last.
+Computer Science student at UEL (graduating Dec 2026) and Data Analyst at a data consultancy. I turn business questions into SQL, models and dashboards that people actually use to decide.
 
-Medium-term focus: deepening expertise in Data Engineering and Data Science.
+- **At work:** 10+ Power BI dashboards built from scratch (requirements, dimensional modeling, ETL, KPIs) for Operations, Finance, Sales and HR, plus daily SQL on PostgreSQL and MySQL.
+- **In research:** a reproducible data science pipeline on ~1.25 GB of genomic data: automated feature engineering, hypothesis testing with FDR correction over 133k+ features, Random Forest classification and explainable AI.
+- **How I work:** I care about data integrity, reproducible pipelines and explaining results clearly to non-technical stakeholders.
+
+**Currently studying:** customer segmentation, churn and experimentation (A/B testing, causal inference), BigQuery and Databricks.
 
 ---
 
@@ -20,7 +24,7 @@ Medium-term focus: deepening expertise in Data Engineering and Data Science.
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-**Data Engineering**
+**Data & Databases**
 
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -28,56 +32,69 @@ Medium-term focus: deepening expertise in Data Engineering and Data Science.
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Languages & ML**
+**Python, Statistics & ML**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Tools & Version Control**
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-*Currently learning: Azure Data Factory · GCP BigQuery*
+*In progress: Google BigQuery · Databricks · AWS Cloud Practitioner · Azure*
 
 ---
 
 ## Experience
 
-**Data Analyst · b4data** — *Mar 2026 – Present*  
-Development of ETL pipelines and dimensional modeling for corporate clients across multiple sectors. Design and optimization of Power BI dashboards with advanced DAX for strategic, tactical, and operational decision support. I act as the bridge between business stakeholders and the data team, translating requirements into technical solutions and presenting results to executives.
+**Data Analyst · b4data** — *Mar 2026 – Present*
+- Built 10+ analytical dashboards in Power BI with advanced DAX, covering requirements, dimensional modeling, ETL and KPI tracking.
+- Daily SQL on PostgreSQL and MySQL: extracting and joining large datasets, defining metrics and validating business hypotheses.
+- Automated manual Excel reports with database integration; present findings and recommendations to clients and executives.
 
-**Research Intern · Bioinformatics, UEL** — *Sep 2025 – Present*  
-Computational pipeline development for the characterization of transposable elements in the fungus *Phakopsora pachyrhizi*. Full cycle: data collection, treatment, analysis, and visualization, with emphasis on reproducibility. Applying classification and clustering techniques with Python, Pandas, and Scikit-Learn. This research is ongoing as my thesis (delivery: 2026).
+**Research Intern, Bioinformatics · UEL** — *Sep 2025 – Present*
+- Pipeline for characterizing transposable elements in the fungus *Phakopsora pachyrhizi*: data cleaning, automated feature engineering and visualization.
+- Fisher's exact test with FDR correction to filter 133k+ features; Random Forest classifier with feature importance and explainable AI.
+- Versioned, documented code on GitHub for reproducibility. This work is the basis of my undergraduate thesis.
 
-**Front-End Developer · UEL** — *Apr 2025 – Feb 2026*  
-Maintenance of institutional web pages with focus on responsiveness and visual standardization (WordPress, HTML/CSS).
+**Front-End Developer · UEL** — *Apr 2025 – Feb 2026*
+- Responsive institutional pages in WordPress with visual standardization and UX best practices.
 
 ---
 
 ## Featured Projects
 
-### Climate Data Analysis — ETL with Apache Spark
-Distributed ETL pipeline for large-scale climate data processing, built with Apache Spark and Docker Desktop orchestrating a cluster of 2 worker nodes. The architecture was designed to handle volume and ensure reproducibility across environments.
-- **Stack:** Python · Apache Spark · Docker Desktop · distributed cluster (1 master + 2 workers)
-- **Focus:** Scalable ingestion, transformation, and structured storage of climate datasets
-- [View Repository](https://github.com/lauratamarozzi/climate-spark-sd)
-
----
-
 ### Sanitation & Dengue Correlation — Paraná
-End-to-end analytical project correlating public infrastructure and health data across municipalities in Paraná.
-- **Sources:** IBGE and SUS public datasets
-- **Process:** Collection, cleaning, dimensional modeling, exploratory analysis, and interactive Power BI dashboard
-- **Output:** Actionable insights on the impact of sanitation deficits on dengue proliferation
-- [View Repository](https://github.com/lauratamarozzi/powerbi-ibge-dengue-dashboard)
+End-to-end analysis relating sanitation infrastructure and dengue cases across Paraná municipalities.
+- **Data:** IBGE, SUS and sanitation public datasets
+- **Process:** ETL, cleaning, dimensional modeling, exploratory analysis, interactive Power BI dashboard
+- **Result:** KPIs and actionable insights on how sanitation deficits relate to dengue spread
+- [View repository](https://github.com/lauratamarozzi/powerbi-ibge-dengue-dashboard)
+
+### Climate Data ETL — Apache Spark + Docker
+Distributed ETL pipeline for large-scale climate data, orchestrated with Docker.
+- **Stack:** Python · Apache Spark · Docker · cluster with 1 master + 2 workers
+- **Focus:** scalable ingestion, transformation and structured storage, with reproducible environments
+- [View repository](https://github.com/lauratamarozzi/climate-spark-sd)
+
+<!--
+Descomente quando o projeto estiver pronto e publicado:
+
+### Customer Retention Lab (synthetic data)
+Study project on a synthetic marketplace dataset: behavioral segmentation, churn model with temporal validation, survival analysis, A/B test and policy simulation.
+- **Stack:** Python · DuckDB · scikit-learn · MLflow · GitHub Actions
+- **Note:** all data is synthetic, generated by the repository's own script.
+- [View repository](https://github.com/lauratamarozzi/retention-lab)
+-->
 
 ---
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lauratamarozzi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laura-tamarozzi/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tamarozzilaura@gmail.com)
