@@ -4,24 +4,19 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/laura-tamarozzi/"><img src="assets/btn-linkedin.svg" alt="Connect on LinkedIn" height="44" /></a>
-<a href="mailto:tamarozzilaura@gmail.com"><img src="assets/btn-email.svg" alt="Send me an email" height="44" /></a>
+**Data Analyst** at b4data &nbsp;·&nbsp; **Bioinformatics researcher** &nbsp;·&nbsp; Open to junior roles in data, ML and R&amp;D (remote)
 
-</div>
+<a href="https://www.linkedin.com/in/laura-tamarozzi/"><img src="https://img.shields.io/badge/LinkedIn-Laura%20Tamarozzi-3B2A4D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:tamarozzilaura@gmail.com"><img src="https://img.shields.io/badge/Email-tamarozzilaura%40gmail.com-3B2A4D?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/lauratamarozzi/classificador-explicavel-te-phakopsora-pachyrhizi"><img src="https://img.shields.io/badge/Thesis%20code-GitHub-3B2A4D?style=flat-square&logo=github&logoColor=white" alt="Thesis code" /></a>
 
-<br/>
-
-## At a glance
-
-<div align="center">
-<img src="assets/glance.svg" alt="At a glance: looking for junior roles in data, ML and R&D; Data Analyst at b4data; B.Sc. Computer Science at UEL; CNPq research; Python, SQL, Power BI, DAX, scikit-learn, Spark, Docker; Portuguese, English, Japanese" width="100%" />
 </div>
 
 ## About me
 
-I'm curious, proactive and observant, and I like to study a problem until I understand it. I sit with the people who live with a problem, work out what actually hurts, and turn it into something they use: a dashboard, a query, a model.
+I'm Laura, a data analyst and bioinformatics researcher who likes to understand a problem before solving it. At b4data I talk with clients to find out what actually hurts and turn it into dashboards and queries they use every day. In research, I spent over a year teaching a model to recognize transposable elements in a fungus genome, and I learned that how you validate a result matters as much as the result itself.
 
-By day I build analytics for business teams, with 10+ Power BI dashboards delivered end to end. In research, I taught a classifier to recognize transposable elements in a fungus genome, and I care as much about how the model is validated as about the model itself.
+I learn fast and by doing: Spark, Docker and statistics came from projects I built, not only from courses. I'm looking for a junior role where I can keep studying, work with real data and grow toward research and development.
 
 ## Research: from the lab to the thesis defense
 
@@ -124,13 +119,6 @@ Descomente quando publicar:
 | **[Customer Retention Lab](https://github.com/lauratamarozzi/retention-lab)** (synthetic data)<br/>Python · DuckDB · scikit-learn · MLflow | Behavioral segmentation, churn model with temporal validation, survival analysis, A/B test and policy simulation |
 -->
 
-<br/>
+## Contact
 
-<div align="center">
-
-**Open to junior roles in data, machine learning, bioinformatics and R&D.**
-
-<a href="https://www.linkedin.com/in/laura-tamarozzi/"><img src="assets/btn-linkedin.svg" alt="Connect on LinkedIn" height="44" /></a>
-<a href="mailto:tamarozzilaura@gmail.com"><img src="assets/btn-email.svg" alt="Send me an email" height="44" /></a>
-
-</div>
+I'm happy to talk about data, bioinformatics or a junior opening on your team. The best ways to reach me are [LinkedIn](https://www.linkedin.com/in/laura-tamarozzi/) and [email](mailto:tamarozzilaura@gmail.com).
