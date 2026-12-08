@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/laura-tamarozzi/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:tamarozzilaura@gmail.com">tamarozzilaura@gmail.com</a>
+<a href="https://www.linkedin.com/in/laura-tamarozzi/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>&nbsp;&nbsp;<a href="mailto:tamarozzilaura@gmail.com"><img src="assets/btn-email.svg" alt="Email me" height="44" /></a>
 
 </div>
 
@@ -133,6 +133,6 @@ Descomente quando publicar:
 
 **Open to junior roles in data, machine learning, bioinformatics and R&D.**
 
-<a href="https://www.linkedin.com/in/laura-tamarozzi/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:tamarozzilaura@gmail.com">tamarozzilaura@gmail.com</a>
+<a href="https://www.linkedin.com/in/laura-tamarozzi/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>&nbsp;&nbsp;<a href="mailto:tamarozzilaura@gmail.com"><img src="assets/btn-email.svg" alt="Email me" height="44" /></a>
 
 </div>

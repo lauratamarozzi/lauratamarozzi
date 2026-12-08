@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 44" width="150" height="44" role="img" aria-label="Email me">
+<rect x="0.5" y="0.5" width="149" height="43" rx="10" fill="#3B2A4D"/>
+<clipPath id="c"><rect x="0.5" y="0.5" width="149" height="43" rx="10"/></clipPath><rect x="0" y="40" width="150" height="4" fill="#B5499F" clip-path="url(#c)"/>
+<rect x="19" y="13" width="22" height="16" rx="3" fill="none" stroke="#FBF7EA" stroke-width="2"/><path d="M20 15 L30 23 L40 15" fill="none" stroke="#FBF7EA" stroke-width="2" stroke-linejoin="round"/>
+<text x="54" y="27.5" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="0.3" fill="#ffffff">Email me</text>
+</svg>

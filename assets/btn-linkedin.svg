@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 44" width="150" height="44" role="img" aria-label="LinkedIn">
+<rect x="0.5" y="0.5" width="149" height="43" rx="10" fill="#3B2A4D"/>
+<clipPath id="c"><rect x="0.5" y="0.5" width="149" height="43" rx="10"/></clipPath><rect x="0" y="40" width="150" height="4" fill="#B5499F" clip-path="url(#c)"/>
+<rect x="20" y="11" width="20" height="20" rx="4" fill="#FBF7EA"/><text x="30" y="26" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="800" fill="#3B2A4D">in</text>
+<text x="54" y="27.5" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="0.3" fill="#ffffff">LinkedIn</text>
+</svg>
