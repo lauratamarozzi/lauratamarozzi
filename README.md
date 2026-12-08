@@ -11,10 +11,14 @@
 
 <br/>
 
-## At a glance
-
 <div align="center">
-<img src="assets/glance.svg" alt="At a glance: looking for junior roles in data, ML and R&D; Data Analyst at b4data; B.Sc. Computer Science at UEL; CNPq research; Python, SQL, Power BI, DAX, scikit-learn, Spark, Docker; Portuguese, English, Japanese" width="100%" />
+
+**Data Analyst** at b4data &nbsp;·&nbsp; **Bioinformatics researcher** (CNPq) &nbsp;·&nbsp; B.Sc. Computer Science, UEL
+
+Python &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; DAX &nbsp;·&nbsp; scikit-learn &nbsp;·&nbsp; Spark &nbsp;·&nbsp; Docker
+
+<sub>Open to junior roles in data, ML and R&amp;D &nbsp;·&nbsp; remote preferred &nbsp;·&nbsp; Londrina, PR</sub>
+
 </div>
 
 ## About me
