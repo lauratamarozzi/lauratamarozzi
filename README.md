@@ -24,14 +24,20 @@ I learn fast and by doing: Spark, Docker and statistics came from projects I bui
 Asian soybean rust, caused by *Phakopsora pachyrhizi*, is a major threat to Brazilian agriculture, and about 93% of the fungus genome is made of transposable elements (TEs). My thesis asks: can an interpretable model learn to tell TEs from other genes, and show *why*?
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#F3EBFA','primaryBorderColor':'#B5499F','primaryTextColor':'#3B2A4D','lineColor':'#9D8DD8','fontFamily':'Georgia, serif'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#F3EBFA','primaryBorderColor':'#B5499F','primaryTextColor':'#3B2A4D','lineColor':'#9D8DD8','fontFamily':'Georgia, serif','clusterBkg':'#FBF7EA','clusterBorder':'#EDB9DC'}}}%%
 flowchart LR
-    A[Genome FASTA<br/>isolate K8108] --> B[k-mer analysis<br/>k = 15]
-    B --> C[Fisher exact test<br/>+ FDR correction]
-    C --> D[Feature engineering<br/>Geno-FE, 301 features<br/>in 7 families]
-    D --> E[Anti-leakage sampling<br/>70 / 15 / 15 split]
-    E --> F[Random Forest<br/>white-box]
-    F --> G[Importance by feature<br/>and by family]
+    subgraph S1["Stage 1: exploratory analysis"]
+        direction LR
+        A[TEs vs control<br/>isolate K8108] --> B[k-mer graphs<br/>k = 15]
+        B --> C[Fisher exact test<br/>+ FDR correction]
+    end
+    subgraph S2["Stage 2: classification pipeline"]
+        direction LR
+        D[Anti-leakage<br/>sampling] --> E[Geno-FE<br/>301 features,<br/>7 families]
+        E --> F[Random Forest<br/>70 / 15 / 15 split]
+        F --> G[Importance by<br/>feature and family]
+    end
+    C -. "motivated feature family 7" .-> E
 ```
 
 | Result | Value |
@@ -40,7 +46,7 @@ flowchart LR
 | ROC-AUC | **99.65% ± 0.15** |
 | Precision / recall (TE class) | 99.14% / 95.92% |
 | Data | 1,958 TEs vs 15,288 control sequences (isolate K8108) |
-| k-mer screening | 620,481 k-mers tested, 426,609 strong candidates after Fisher + FDR |
+| Exploratory analysis | 620,481 k-mers tested, 426,609 strong candidates after Fisher + FDR (guided the feature design; not part of the classifier itself) |
 | What drives the model | Sub-k-mers (27.5%), repeat structure (26.6%), observed/expected ratio (26.5%) |
 | Hardware | Consumer machine, no GPU, open-source libraries (scikit-learn, Biopython) |
 
@@ -80,14 +86,18 @@ And defended it as my **thesis in Computer Science at UEL**:
 ## Languages and tools
 
 <div align="center">
-
-<img src="assets/languages.svg" alt="Languages in my public repositories" width="100%" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=py,postgres,mysql,java,ts,docker,git,github,jupyter,spark,pandas,numpy,sklearn&theme=light&perline=13" alt="Tech stack icons" />
-
+<img src="assets/languages.svg" alt="Public code by language: Java 38%, HTML/CSS 27%, JavaScript 17%, Python 15%, SQL 3%, C++ 0.2%" width="100%" />
 </div>
+
+<br/>
+
+**Languages** &nbsp; Python · SQL · DAX · Java · JavaScript · TypeScript · HTML/CSS · C++
+
+**Data and ML** &nbsp; pandas · NumPy · SciPy · scikit-learn · Biopython · Apache Spark (PySpark) · Jupyter
+
+**BI and databases** &nbsp; Power BI · PostgreSQL · MySQL · Excel
+
+**Engineering** &nbsp; Git · GitHub · Docker · Docker Compose
 
 ## Experience
 
