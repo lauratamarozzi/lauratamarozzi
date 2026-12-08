@@ -87,14 +87,18 @@ And defended it as my **thesis in Computer Science at UEL**:
 ## Languages and tools
 
 <div align="center">
-
-<img src="assets/languages.svg" alt="Languages in my public repositories" width="100%" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=py,postgres,mysql,java,ts,docker,git,github,jupyter,spark,pandas,numpy,sklearn&theme=light&perline=13" alt="Tech stack icons" />
-
+<img src="assets/languages.svg" alt="Public code by language: Java 38%, HTML/CSS 27%, JavaScript 17%, Python 15%, SQL 3%, C++ 0.2%" width="100%" />
 </div>
+
+<br/>
+
+**Languages** &nbsp; Python · SQL · DAX · Java · JavaScript · TypeScript · HTML/CSS · C++
+
+**Data and ML** &nbsp; pandas · NumPy · SciPy · scikit-learn · Biopython · Apache Spark (PySpark) · Jupyter
+
+**BI and databases** &nbsp; Power BI · PostgreSQL · MySQL · Excel
+
+**Engineering** &nbsp; Git · GitHub · Docker · Docker Compose
 
 ## Experience
 
