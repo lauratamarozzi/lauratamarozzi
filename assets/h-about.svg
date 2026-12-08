@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 60" width="1000" height="60" role="img" aria-label="About me">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7E6CC4"/><stop offset="1" stop-color="#B5499F"/></linearGradient></defs>
-<line x1="226" y1="30" x2="990" y2="30" stroke="#EDB9DC" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
-<circle cx="986" cy="30" r="6" fill="#E8962E"/>
-<rect x="2" y="6" width="212" height="48" rx="24" fill="url(#g)"/>
-<g transform="translate(18,17)"><rect width="13" height="13" fill="#EDB9DC"/><rect x="13" width="13" height="13" fill="#F4AE98"/><rect y="13" width="13" height="13" fill="#F4AE98"/><rect x="13" y="13" width="13" height="13" fill="#FBF7EA"/></g>
-<text x="56" y="39" font-family="Georgia,'Times New Roman',serif" font-size="25" font-weight="700" fill="#fff">About me</text></svg>
