@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="assets/banner.svg" alt="Laura Tamarozzi - Data, Machine Learning and Bioinformatics" width="100%" />
 
 <br/>
